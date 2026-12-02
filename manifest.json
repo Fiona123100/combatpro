@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "latestWorldbook": "1.7.5",
+  "releases": [
+    {
+      "version": "1.5.0",
+      "minWorldbook": "1.7.1",
+      "maxWorldbook": "*",
+      "tag": "v1.5.0",
+      "pathPrefix": "releases/v1.5.0",
+      "scripts": {
+        "action-picker": "action-picker.js",
+        "battle-directory": "battle-directory.js"
+      },
+      "note": "双脚本版本号统一自 v1.5.0 起计，接入世界书版本匹配、只读冲突巡检与一键原地热更新"
+    }
+  ]
+}
