@@ -75,8 +75,10 @@
 2. **双脚本身份与版本标记**
    - 行动选择器首行：`// 战斗行动选择器 v1.5.0 · 酒馆助手独立脚本 · @combatpro-script action-picker @version 1.5.0`
    - 战斗目录首行：`// 战斗回合与阶段目录 v1.5.0 · 跟随面板主题与字体 · @combatpro-script battle-directory @version 1.5.0`
-   - 脚本树查找优先级（覆盖 `global`、`preset`、`character` 作用域及文件夹内部）：
-     `运行实例 getScriptId()` > `正文 @combatpro-script 标记` > `固定脚本 UUID` > `脚本名称前缀（战斗行动选择器 / 战斗回合与阶段目录）`。
+   - 脚本树查找采用**跨作用域两阶段严格锁定**（覆盖 `global`、`preset`、`character` 及嵌套文件夹）：
+     1. 优先仅在本脚本 `iframe` 内读取运行态 `getScriptId()`（兜底解析 `TH-script--<name>--<id>`，绝不从外层父窗口误读）精确锁定唯一条目；
+     2. 兜底匹配仅锁定已启用条目，**绝不覆盖其他作用域里 `enabled: false` 的禁用冷备份副本**。
+   - **安全生命周期与草稿接力**：沿 `parent` 安全爬升至最高同源窗口；监听 `frameElement` 祖先链直接子节点卸载（零流式开销）与 `pagehide/beforeunload` 自动清扫顶层入口按钮；热更写库前自动将当前未发送的行动草稿接力至 `sessionStorage`，宿主重载新实例后无缝恢复。
 
 ---
 
@@ -114,7 +116,8 @@ Fiona123100/combatpro (main)
   ]
 }
 ```
-- 拉取新版脚本源码时，优先请求不可变的 `@<tag>/releases/vX.Y.Z/...`（jsDelivr 永久缓存、零刷新延迟），失败时自动回退 `@main/releases/vX.Y.Z/...`。
+- 拉取新版脚本源码时，优先请求不可变的 `@<tag>/releases/vX.Y.Z/...`（jsDelivr 永久缓存、零刷新延迟，四节点全开），失败时自动回退 `@main/releases/vX.Y.Z/...`。
+- **防 `gcore` 可变分支脏缓存与自动 Purge**：拉取可变分支 `@main/manifest.json` 时自动跳过 `gcore.jsdelivr.net`（仅走 `testingcf / fastly / cdn` 并开启 `cache: 'no-store'` + 节点可用性记忆）；每次通过 `publish-github.cjs` 发版推送后自动调用 `purge.jsdelivr.net` 刷新边缘缓存。
 
 ---
 

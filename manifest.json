@@ -3,6 +3,18 @@
   "latestWorldbook": "1.7.6",
   "releases": [
     {
+      "version": "1.5.1",
+      "minWorldbook": "1.7.1",
+      "maxWorldbook": "*",
+      "tag": "v1.5.1",
+      "pathPrefix": "releases/v1.5.1",
+      "scripts": {
+        "action-picker": "action-picker.js",
+        "battle-directory": "battle-directory.js"
+      },
+      "note": "热更新与生命周期加固：防 gcore 可变分支脏缓存、跨作用域两阶段隔离、iframe 卸载清扫与行动草稿接力"
+    },
+    {
       "version": "1.5.0",
       "minWorldbook": "1.7.1",
       "maxWorldbook": "*",
