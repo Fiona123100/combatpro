@@ -3,6 +3,18 @@
   "latestWorldbook": "1.7.6",
   "releases": [
     {
+      "version": "1.5.2",
+      "minWorldbook": "1.7.1",
+      "maxWorldbook": "*",
+      "tag": "v1.5.2",
+      "pathPrefix": "releases/v1.5.2",
+      "scripts": {
+        "action-picker": "action-picker.js",
+        "battle-directory": "battle-directory.js"
+      },
+      "note": "根治 testingcf/gcore 对 @main 分支的 12 小时强缓存：接入 Tag 元数据发现 + 优先拉取不可变 @Tag/manifest.json 与秒级 Purge 的 cdn/fastly 节点"
+    },
+    {
       "version": "1.5.1",
       "minWorldbook": "1.7.1",
       "maxWorldbook": "*",
