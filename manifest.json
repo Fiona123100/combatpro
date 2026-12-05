@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "latestWorldbook": "1.7.6",
+  "latestWorldbook": "1.7.7",
   "releases": [
+    {
+      "version": "1.5.3",
+      "minWorldbook": "1.7.1",
+      "maxWorldbook": "*",
+      "tag": "v1.5.3",
+      "pathPrefix": "releases/v1.5.3",
+      "scripts": {
+        "action-picker": "action-picker.js",
+        "battle-directory": "battle-directory.js"
+      },
+      "note": "战斗目录新增全功能战况回放与流式实况跟播（含左右同步正文、命定之诗思维链折叠、双全屏与直呼行动选择）；行动选择器新增自定义执行序列、长按拖拽编排与参战单位立绘底纹状态卡"
+    },
     {
       "version": "1.5.2",
       "minWorldbook": "1.7.1",
