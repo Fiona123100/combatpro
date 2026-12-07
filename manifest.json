@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "latestWorldbook": "1.7.7",
+  "latestWorldbook": "1.7.8",
   "releases": [
+    {
+      "version": "1.5.4",
+      "minWorldbook": "1.7.1",
+      "maxWorldbook": "*",
+      "tag": "v1.5.4",
+      "pathPrefix": "releases/v1.5.4",
+      "scripts": {
+        "action-picker": "action-picker.js",
+        "battle-directory": "battle-directory.js"
+      },
+      "note": "战斗目录新增活跃战斗打开自动进入回放、右侧自适应持续战况记录（己/友/敌三色标识与全量胶囊标签美化）及战术动作具体招式名/多目标结算增强；配套适配世界书 v1.7.8 奇袭机制、初始环境指导与拉丁铭文独立条目"
+    },
     {
       "version": "1.5.3",
       "minWorldbook": "1.7.1",
