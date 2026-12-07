@@ -3,6 +3,18 @@
   "latestWorldbook": "1.7.8",
   "releases": [
     {
+      "version": "1.5.5",
+      "minWorldbook": "1.7.1",
+      "maxWorldbook": "*",
+      "tag": "v1.5.5",
+      "pathPrefix": "releases/v1.5.5",
+      "scripts": {
+        "action-picker": "action-picker.js",
+        "battle-directory": "battle-directory.js"
+      },
+      "note": "有效距离与目标类型标签后可带备注括号（如“贴身(0)(近战)”“单体(敌方)(施法)”）；武器带多个分开的有效距离时普通攻击按备注拆分为多种模式；修复异常窗口尺寸下入口被钉到角落导致面板压扁"
+    },
+    {
       "version": "1.5.4",
       "minWorldbook": "1.7.1",
       "maxWorldbook": "*",
