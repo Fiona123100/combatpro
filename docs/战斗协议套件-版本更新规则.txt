@@ -126,7 +126,7 @@ Fiona123100/combatpro (main)
 }
 ```
 - 拉取新版脚本源码时，优先请求不可变的 `@<tag>/releases/vX.Y.Z/...`（jsDelivr 永久缓存、零刷新延迟，四节点全开），失败时自动回退 `@main/releases/vX.Y.Z/...`。
-- **防 `gcore` 可变分支脏缓存与自动 Purge**：拉取可变分支 `@main/manifest.json` 时自动跳过 `gcore.jsdelivr.net`（仅走 `testingcf / fastly / cdn` 并开启 `cache: 'no-store'` + 节点可用性记忆）；每次通过 `publish-github.cjs` 发版推送后自动调用 `purge.jsdelivr.net` 刷新边缘缓存。
+- **零等待 Tag 发现 + 防 `gcore` 可变分支脏缓存 + 源站确认后 Purge**：客户端并发探测 GitHub 原生 `api.github.com/repos/.../tags`（0 秒实时发现新 Tag）与 `data.jsdelivr.com` 标签索引，优先通过不可变 `@<tag>/manifest.json` 拉取最新清单，同时与 `@main/manifest.json`（仅走 `cdn / fastly / testingcf`，彻底跳过 `gcore`）及 `raw.githubusercontent.com` 取最高版本；发版脚本 `publish-github.cjs` 推送后先轮询确认 GitHub 源站已同步新版本，再预热 `@<tag>` 并循环执行 `purge.jsdelivr.net` 直至验证 `cdn.jsdelivr.net@main/manifest.json` 翻转成功，彻底消除 30 分钟索引等待期。
 
 ---
 
