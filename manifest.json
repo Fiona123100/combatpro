@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "latestWorldbook": "1.7.8",
+  "latestWorldbook": "1.8.0",
   "releases": [
+    {
+      "version": "1.6.0",
+      "minWorldbook": "1.7.1",
+      "maxWorldbook": "*",
+      "tag": "v1.6.0",
+      "pathPrefix": "releases/v1.6.0",
+      "scripts": {
+        "action-picker": "action-picker.js",
+        "battle-directory": "battle-directory.js"
+      },
+      "note": "全面支持一维/二维双模战场网格（配套世界书 v1.8.0 与美化正则 DLC1.8.0，向下兼容 v1.7.1~v1.7.8）：新增只读三态坐标维度切换、二维防误触滚轮/双指缩放与长按平移、一维/二维单位与格点自由测距（1位小数实距胶囊、再点取消与可控角色自动跳转指挥）、行动选择器左右分栏（参战单位状态挂载地图下方）、回放底部单位抽屉伸缩、普攻不限阵营及无{范围参考}持续区域/其它效果解析"
+    },
     {
       "version": "1.5.5",
       "minWorldbook": "1.7.1",
-      "maxWorldbook": "*",
+      "maxWorldbook": "1.7.8",
       "tag": "v1.5.5",
       "pathPrefix": "releases/v1.5.5",
       "scripts": {
@@ -17,7 +29,7 @@
     {
       "version": "1.5.4",
       "minWorldbook": "1.7.1",
-      "maxWorldbook": "*",
+      "maxWorldbook": "1.7.8",
       "tag": "v1.5.4",
       "pathPrefix": "releases/v1.5.4",
       "scripts": {
@@ -29,7 +41,7 @@
     {
       "version": "1.5.3",
       "minWorldbook": "1.7.1",
-      "maxWorldbook": "*",
+      "maxWorldbook": "1.7.8",
       "tag": "v1.5.3",
       "pathPrefix": "releases/v1.5.3",
       "scripts": {
@@ -41,7 +53,7 @@
     {
       "version": "1.5.2",
       "minWorldbook": "1.7.1",
-      "maxWorldbook": "*",
+      "maxWorldbook": "1.7.8",
       "tag": "v1.5.2",
       "pathPrefix": "releases/v1.5.2",
       "scripts": {
@@ -53,7 +65,7 @@
     {
       "version": "1.5.1",
       "minWorldbook": "1.7.1",
-      "maxWorldbook": "*",
+      "maxWorldbook": "1.7.8",
       "tag": "v1.5.1",
       "pathPrefix": "releases/v1.5.1",
       "scripts": {
@@ -65,7 +77,7 @@
     {
       "version": "1.5.0",
       "minWorldbook": "1.7.1",
-      "maxWorldbook": "*",
+      "maxWorldbook": "1.7.8",
       "tag": "v1.5.0",
       "pathPrefix": "releases/v1.5.0",
       "scripts": {
