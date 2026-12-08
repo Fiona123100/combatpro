@@ -667,7 +667,7 @@
       "role": 0,
       "depth": 4,
       "order": 0,
-      "content": "",
+      "content": "<%_ /* 启用本条目即开启二维战场坐标模式 */ _%>",
       "useProbability": true,
       "probability": 100,
       "excludeRecursion": false,
