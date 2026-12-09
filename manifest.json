@@ -3,6 +3,18 @@
   "latestWorldbook": "1.8.0",
   "releases": [
     {
+      "version": "1.6.1",
+      "minWorldbook": "1.7.1",
+      "maxWorldbook": "*",
+      "tag": "v1.6.1",
+      "pathPrefix": "releases/v1.6.1",
+      "scripts": {
+        "action-picker": "action-picker.js",
+        "battle-directory": "battle-directory.js"
+      },
+      "note": "修复移动端战况回放无法上下拖拽调节各区块高度及底栏分隔线拖动时底边异常上移的问题（补齐窄屏实时态势/同步正文/战况记录可拖拽横线、解锁嵌套触摸滚动链并锚定底栏底边）；热更新接入 GitHub Tags API + Raw 多源并发 0 秒发现，彻底消除发版索引等待期"
+    },
+    {
       "version": "1.6.0",
       "minWorldbook": "1.7.1",
       "maxWorldbook": "*",
