@@ -3,6 +3,18 @@
   "latestWorldbook": "1.8.0",
   "releases": [
     {
+      "version": "1.6.3",
+      "minWorldbook": "1.7.1",
+      "maxWorldbook": "*",
+      "tag": "v1.6.3",
+      "pathPrefix": "releases/v1.6.3",
+      "scripts": {
+        "action-picker": "action-picker.js",
+        "battle-directory": "battle-directory.js"
+      },
+      "note": "修复移动端存在一维/二维坐标轴时正文与战况记录分隔条受最小高度与外层滚动回弹限制无法继续向上拖动的问题（支持 1:1 顺滑拖至顶边自动收起实时态势并可随时下拉/点击展开）；修复移动端二维棋子头像过小及浏览器最小字号放大导致「起/标」角标与朝向箭头遮挡头像的问题"
+    },
+    {
       "version": "1.6.2",
       "minWorldbook": "1.7.1",
       "maxWorldbook": "*",
