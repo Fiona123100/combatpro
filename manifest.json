@@ -3,6 +3,18 @@
   "latestWorldbook": "1.8.0",
   "releases": [
     {
+      "version": "1.6.2",
+      "minWorldbook": "1.7.1",
+      "maxWorldbook": "*",
+      "tag": "v1.6.2",
+      "pathPrefix": "releases/v1.6.2",
+      "scripts": {
+        "action-picker": "action-picker.js",
+        "battle-directory": "battle-directory.js"
+      },
+      "note": "修复移动端战况回放同时开启「当帧同步正文」与「战况记录」后关闭其一时，剩余单栏被旧高度锁死、留下空白且无法继续拖动的问题（单栏与收拢态自动自适应铺满并随分隔条实时双向伸缩）"
+    },
+    {
       "version": "1.6.1",
       "minWorldbook": "1.7.1",
       "maxWorldbook": "*",
