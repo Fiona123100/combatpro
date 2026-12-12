@@ -3,6 +3,18 @@
   "latestWorldbook": "1.8.0",
   "releases": [
     {
+      "version": "1.6.4",
+      "minWorldbook": "1.7.1",
+      "maxWorldbook": "*",
+      "tag": "v1.6.4",
+      "pathPrefix": "releases/v1.6.4",
+      "scripts": {
+        "action-picker": "action-picker.js",
+        "battle-directory": "battle-directory.js"
+      },
+      "note": "二维战场同格小棋子可从名单选人。战况回放支持查看对应楼层的状态栏，滚到参战单位下方即可展开。补齐状态栏图标，分隔线可拖至最左或最上收起区域。"
+    },
+    {
       "version": "1.6.3",
       "minWorldbook": "1.7.1",
       "maxWorldbook": "*",
