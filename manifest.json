@@ -3,6 +3,18 @@
   "latestWorldbook": "1.8.0",
   "releases": [
     {
+      "version": "1.6.5",
+      "minWorldbook": "1.7.1",
+      "maxWorldbook": "*",
+      "tag": "v1.6.5",
+      "pathPrefix": "releases/v1.6.5",
+      "scripts": {
+        "action-picker": "action-picker.js",
+        "battle-directory": "battle-directory.js"
+      },
+      "note": "战况回放的「当帧同步正文」支持酒馆显示正则生成的交互卡片，可切换回静态正文。同段多张卡片独立显示，本轮切帧保留展开状态。流式文字照常更新，当前楼层生成结束后自动加载交互。"
+    },
+    {
       "version": "1.6.4",
       "minWorldbook": "1.7.1",
       "maxWorldbook": "*",
