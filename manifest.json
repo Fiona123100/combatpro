@@ -3,6 +3,18 @@
   "latestWorldbook": "1.8.1",
   "releases": [
     {
+      "version": "1.6.6",
+      "minWorldbook": "1.7.1",
+      "maxWorldbook": "*",
+      "tag": "v1.6.6",
+      "pathPrefix": "releases/v1.6.6",
+      "scripts": {
+        "action-picker": "action-picker.js",
+        "battle-directory": "battle-directory.js"
+      },
+      "note": "优化行动选择器位移技能落点选择：支持在一维坐标轴与二维战场网格中直接点击当前位置（含单人或多人同格、行动者棋子覆盖格）选为原地不位移落点，并在位移栏提供「保持原地」快捷按钮。"
+    },
+    {
       "version": "1.6.5",
       "minWorldbook": "1.7.1",
       "maxWorldbook": "*",
