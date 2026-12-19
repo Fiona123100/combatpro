@@ -6,7 +6,7 @@
 
 ## 📦 当前最新发布版本
 
-[下载五件套 ZIP](https://raw.githubusercontent.com/Fiona123100/combatpro/v1.6.7/packages/COMBATPRO-v1.8.2-scripts-v1.6.7.zip) · [本次更新说明](./docs/世界书v1.8.2与双脚本v1.6.7-套件更新说明.txt)
+[下载五件套 ZIP](https://raw.githubusercontent.com/Fiona123100/combatpro/v1.6.7/packages/COMBATPRO-v1.8.2-scripts-v1.6.7.zip) · [v1.8.2 完整更新日志](./docs/v1.8.2更新日志（相对于v1.8.1）.txt) · [升级与操作速览](./docs/世界书v1.8.2与双脚本v1.6.7-套件更新说明.txt)
 
 解压后可分别导入 5 个 JSON。已安装双脚本的用户可直接在行动选择器中更新两个脚本。
 
@@ -72,6 +72,7 @@ combatpro/
 ```
 
 详细更新内容与版本规则请参阅：
+- [`docs/v1.8.2更新日志（相对于v1.8.1）.txt`](./docs/v1.8.2更新日志（相对于v1.8.1）.txt)
 - [`docs/状态栏美化v1.6（相对于v1.5）-更新说明.txt`](./docs/状态栏美化v1.6（相对于v1.5）-更新说明.txt)
 - [`docs/v1.8.1更新日志（相对于v1.8.0）.txt`](./docs/v1.8.1更新日志（相对于v1.8.0）.txt)
 - [`docs/v1.8.0更新日志（相对于v1.7.8）.txt`](./docs/v1.8.0更新日志（相对于v1.7.8）.txt)
