@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "latestWorldbook": "1.8.1",
+  "latestWorldbook": "1.8.2",
   "releases": [
+    {
+      "version": "1.6.7",
+      "minWorldbook": "1.7.1",
+      "maxWorldbook": "*",
+      "tag": "v1.6.7",
+      "pathPrefix": "releases/v1.6.7",
+      "scripts": {
+        "action-picker": "action-picker.js",
+        "battle-directory": "battle-directory.js"
+      },
+      "note": "二维战场支持拖动或点选折点规划自由轨迹，也可手填坐标。行动选择器预览路径长度，战斗目录回放实际轨迹。"
+    },
     {
       "version": "1.6.6",
       "minWorldbook": "1.7.1",
