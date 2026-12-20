@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "latestWorldbook": "1.8.2",
+  "latestWorldbook": "1.8.3",
   "releases": [
+    {
+      "version": "1.6.8",
+      "minWorldbook": "1.7.1",
+      "maxWorldbook": "*",
+      "tag": "v1.6.8",
+      "pathPrefix": "releases/v1.6.8",
+      "scripts": {
+        "action-picker": "action-picker.js",
+        "battle-directory": "battle-directory.js"
+      },
+      "note": "行动选择器与格式检查兼容特殊行动的[消耗: 无: 资源]，并支持将技能与物品子效果中的[消耗: 动作/攻击/攻击+动作: 资源]拆分为独立行动卡（配套世界书 v1.8.3 预设地图比例尺[10m, 100m)归一化与独立子效果消耗规则）。"
+    },
     {
       "version": "1.6.7",
       "minWorldbook": "1.7.1",
