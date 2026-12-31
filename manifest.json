@@ -3,6 +3,18 @@
   "latestWorldbook": "1.8.4",
   "releases": [
     {
+      "version": "1.6.10",
+      "minWorldbook": "1.7.1",
+      "maxWorldbook": "*",
+      "tag": "v1.6.10",
+      "pathPrefix": "releases/v1.6.10",
+      "scripts": {
+        "action-picker": "action-picker.js",
+        "battle-directory": "battle-directory.js"
+      },
+      "note": "修正二维战场「移动」卡片的说明，明确写为「上下左右移动 1 格（D=1）」。移动和疾跑的判定保持不变，战斗目录同步版本号。"
+    },
+    {
       "version": "1.6.9",
       "minWorldbook": "1.7.1",
       "maxWorldbook": "*",
